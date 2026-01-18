@@ -1,0 +1,23 @@
+[
+  {
+    "Id": 1234,
+    "FullName": "sajjad ali",
+    "Program": "BS(AI)",
+    "Semester": 2,
+    "Marks": 100
+  },
+  {
+    "Id": 123123,
+    "FullName": "meer hussain",
+    "Program": "BS(SE)",
+    "Semester": 4,
+    "Marks": 80
+  },
+  {
+    "Id": 12345,
+    "FullName": "meer",
+    "Program": "BS(AI)",
+    "Semester": 3,
+    "Marks": 90
+  }
+]

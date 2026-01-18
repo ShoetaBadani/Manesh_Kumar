@@ -1,0 +1,15 @@
+C:\Users\Sajjad Baloch\Desktop\Razzaq\VPLAssistPlus\bin\Debug\net6.0-windows\VPLAssistPlus.exe
+C:\Users\Sajjad Baloch\Desktop\Razzaq\VPLAssistPlus\bin\Debug\net6.0-windows\VPLAssistPlus.deps.json
+C:\Users\Sajjad Baloch\Desktop\Razzaq\VPLAssistPlus\bin\Debug\net6.0-windows\VPLAssistPlus.runtimeconfig.json
+C:\Users\Sajjad Baloch\Desktop\Razzaq\VPLAssistPlus\bin\Debug\net6.0-windows\VPLAssistPlus.dll
+C:\Users\Sajjad Baloch\Desktop\Razzaq\VPLAssistPlus\bin\Debug\net6.0-windows\VPLAssistPlus.pdb
+C:\Users\Sajjad Baloch\Desktop\Razzaq\VPLAssistPlus\obj\Debug\net6.0-windows\VPLAssistPlus.csproj.AssemblyReference.cache
+C:\Users\Sajjad Baloch\Desktop\Razzaq\VPLAssistPlus\obj\Debug\net6.0-windows\VPLAssistPlus.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sajjad Baloch\Desktop\Razzaq\VPLAssistPlus\obj\Debug\net6.0-windows\VPLAssistPlus.AssemblyInfoInputs.cache
+C:\Users\Sajjad Baloch\Desktop\Razzaq\VPLAssistPlus\obj\Debug\net6.0-windows\VPLAssistPlus.AssemblyInfo.cs
+C:\Users\Sajjad Baloch\Desktop\Razzaq\VPLAssistPlus\obj\Debug\net6.0-windows\VPLAssistPlus.csproj.CoreCompileInputs.cache
+C:\Users\Sajjad Baloch\Desktop\Razzaq\VPLAssistPlus\obj\Debug\net6.0-windows\VPLAssistPlus.dll
+C:\Users\Sajjad Baloch\Desktop\Razzaq\VPLAssistPlus\obj\Debug\net6.0-windows\refint\VPLAssistPlus.dll
+C:\Users\Sajjad Baloch\Desktop\Razzaq\VPLAssistPlus\obj\Debug\net6.0-windows\VPLAssistPlus.pdb
+C:\Users\Sajjad Baloch\Desktop\Razzaq\VPLAssistPlus\obj\Debug\net6.0-windows\VPLAssistPlus.genruntimeconfig.cache
+C:\Users\Sajjad Baloch\Desktop\Razzaq\VPLAssistPlus\obj\Debug\net6.0-windows\ref\VPLAssistPlus.dll
